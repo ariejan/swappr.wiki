@@ -6,9 +6,10 @@ The wizard helps people to get first access to Swappr. The steps are detailed be
 
 Note: after 'signing up', the user has 2 days to confirm their email and are directly granted access to Swappr.
 
-1. Enter your email/password and/or sign in.
-2. Complete your address/bank-account profile
-3. Go to dashboard
+1. Enter your email/password
+2. Fill out your address
+3. Fill out your bank account
+3. Go to your deals overview
 
 ## Create-a-Deal wizard
 
