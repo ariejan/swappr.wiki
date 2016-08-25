@@ -10,7 +10,7 @@ Note: after 'signing up', the user has 2 days to confirm their email and are dir
 2. Complete your address/bank-account profile
 3. Go to dashboard
 
-## Create a deal
+## Create-a-Deal wizard
 
 3. Enter other party email* and name+ (creates User regardless)
 4. Enter transaction details
